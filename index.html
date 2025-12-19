@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Image Generator</h1>
+        <p>Type a description below to create an image from scratch.</p>
+
+        <div class="input-section">
+            <input type="text" id="user-prompt" placeholder="e.g. A futuristic city at sunset...">
+            <button id="generate-btn">Generate Image</button>
+        </div>
+
+        <div class="result-section">
+            <p id="status-text"></p>
+            <img id="generated-image" src="" alt="Your image will appear here" style="display: none;">
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
