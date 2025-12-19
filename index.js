@@ -5,7 +5,7 @@ const statusText = document.getElementById("status-text");
 const generatedImage = document.getElementById("generated-image");
 
 // 2. Add your Hugging Face API Token here
-const authToken = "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"; 
+#const authToken = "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"; 
 
 // 3. Create the function to call the AI API
 async function queryAI(data) {
